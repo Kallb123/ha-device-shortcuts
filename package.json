@@ -1,0 +1,32 @@
+{
+  "name": "ha-device-shortcuts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Adds a \"Device info\" tap action to Home Assistant dashboard cards",
+  "license": "Apache-2.0",
+  "repository": "github:Kallb123/ha-device-shortcuts",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "typecheck": "tsc",
+    "lint": "eslint . && prettier --check .",
+    "format": "eslint --fix . && prettier --write .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "ha": "docker compose -f dev/docker-compose.yml up"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "happy-dom": "^21.0.4",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
+  }
+}

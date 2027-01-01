@@ -1,0 +1,15 @@
+# Local development instance. Start it with `npm run ha`.
+homeassistant:
+  name: Device Shortcuts dev
+
+default_config:
+
+# Fake devices to link to.
+demo:
+
+# Load the local build the same way HACS would: as a dashboard resource.
+lovelace:
+  resource_mode: yaml
+  resources:
+    - url: /local/ha-device-shortcuts.js
+      type: module
