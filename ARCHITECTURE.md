@@ -87,6 +87,7 @@ The custom card is the fallback if patching becomes impractical.
 | Path                       | Purpose                                                        |
 | -------------------------- | -------------------------------------------------------------- |
 | `src/index.ts`             | Entry point. Logs the version and, later, installs the patch   |
+| `src/device-action.ts`     | Converts between device IDs and `navigate` actions             |
 | `test/`                    | Unit tests (Vitest with happy-dom)                             |
 | `dev/`                     | Local Home Assistant with demo devices                         |
 | `build.mjs`                | Bundles `src/` into `dist/ha-device-shortcuts.js` with esbuild |
